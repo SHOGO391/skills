@@ -14,7 +14,7 @@
     "acorn": "8.19.0",
     "acorn-walk": "8.3.5",
     "parse-srcset": "1.0.2",
-    "parse5": "8.0.1",
+    "parse5": "8.1.1",
     "playwright": "1.64.0",
     "postcss": "8.5.29",
     "postcss-value-parser": "4.2.0",
